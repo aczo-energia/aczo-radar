@@ -914,3 +914,11 @@
 2026-11-28 02:03  MIBGAS: curva de 11 productos (2026-11-27) · pesos suman 12
 2026-11-28 02:03  Excel gas regenerado OK
 2026-11-28 02:03  JSON de la API regenerado OK
+2026-11-29 00:43  OMIE: 1 días nuevos · 121 en caché desde 2026-11-01 · sin publicar aún: 2026-11-30
+2026-11-29 00:43  OMIE: diario del mes → 29 días
+2026-11-29 00:43  OMIP: 16 instrumentos · suma de pesos 12 (debe ser 12)
+2026-11-29 00:43  Excel regenerado OK
+2026-11-29 00:43  MIBGAS: spot con 1429 días de entrega (último 2026-11-29)
+2026-11-29 00:43  MIBGAS: curva de 11 productos (2026-11-27) · pesos suman 12
+2026-11-29 00:43  Excel gas regenerado OK
+2026-11-29 00:43  JSON de la API regenerado OK
