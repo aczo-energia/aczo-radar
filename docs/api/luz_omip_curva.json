@@ -1,68 +1,62 @@
 {
- "actualizado": "2026-11-30T01:29:41",
+ "actualizado": "2026-12-01T09:00:27",
  "unidad": "EUR/MWh",
- "fecha_curva": "2026-11-30",
- "forward_12m": 126.91,
+ "fecha_curva": "2026-12-01",
+ "forward_12m": 121.66,
  "instrumentos": [
   {
    "clave": "M1",
-   "instrumento": "FTB M Dec-26",
-   "precio": 185.05,
-   "peso_forward": 1
+   "instrumento": "FTB M Jan-27",
+   "precio": 197.75,
+   "peso_forward": 0
   },
   {
    "clave": "M2",
-   "instrumento": "FTB M Jan-27",
-   "precio": 193.75,
+   "instrumento": "FTB M Feb-27",
+   "precio": 183.5,
    "peso_forward": 0
   },
   {
    "clave": "M3",
-   "instrumento": "FTB M Feb-27",
-   "precio": 182.72,
+   "instrumento": "FTB M Mar-27",
+   "precio": 120.0,
    "peso_forward": 0
   },
   {
    "clave": "M4",
-   "instrumento": "FTB M Mar-27",
-   "precio": 118.9,
+   "instrumento": "FTB M Apr-27",
+   "precio": 85.54,
    "peso_forward": 0
   },
   {
    "clave": "M5",
-   "instrumento": "FTB M Apr-27",
-   "precio": 85.11,
-   "peso_forward": 0
-  },
-  {
-   "clave": "M6",
    "instrumento": "FTB M May-27",
-   "precio": 88.06,
+   "precio": 88.5,
    "peso_forward": 0
   },
   {
    "clave": "Q1",
    "instrumento": "FTB Q1-27",
-   "precio": 164.56,
+   "precio": 166.56,
    "peso_forward": 3
   },
   {
    "clave": "Q2",
    "instrumento": "FTB Q2-27",
-   "precio": 88.06,
+   "precio": 88.5,
    "peso_forward": 3
   },
   {
    "clave": "Q3",
    "instrumento": "FTB Q3-27",
-   "precio": 115.5,
+   "precio": 115.83,
    "peso_forward": 3
   },
   {
    "clave": "Q4",
    "instrumento": "FTB Q4-27",
-   "precio": 116.73,
-   "peso_forward": 2
+   "precio": 115.75,
+   "peso_forward": 3
   },
   {
    "clave": "Q5",
@@ -85,7 +79,7 @@
   {
    "clave": "Y1",
    "instrumento": "FTB YR-27",
-   "precio": 121.06,
+   "precio": 121.5,
    "peso_forward": 0
   },
   {
@@ -97,7 +91,7 @@
   {
    "clave": "Y3",
    "instrumento": "FTB YR-29",
-   "precio": 61.5,
+   "precio": 62.25,
    "peso_forward": 0
   }
  ]
