@@ -1,11 +1,15 @@
 {
- "actualizado": "2026-12-01T09:00:27",
+ "actualizado": "2026-12-02T15:42:04",
  "unidad": "EUR/MWh",
  "mes": "2026-12",
  "dias": [
   {
    "fecha": "2026-12-01",
    "precio": 84.64
+  },
+  {
+   "fecha": "2026-12-02",
+   "precio": 82.86
   }
  ]
 }
