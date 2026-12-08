@@ -1,12 +1,12 @@
 {
- "actualizado": "2026-12-07T01:21:25",
+ "actualizado": "2026-12-08T06:29:29",
  "unidad": "EUR/MWh",
  "luz": {
   "fuente": "OMIE (spot) + OMIP (futuros)",
   "spot_mes_en_curso": {
    "mes": "2026-12",
-   "media": 225.73,
-   "dias_con_dato": 7
+   "media": 224.63,
+   "dias_con_dato": 8
   },
   "spot_ultimo_mes_cerrado": {
    "mes": "2026-11",
@@ -16,11 +16,11 @@
    "media": 170.04
   },
   "spot_media_12m": 88.86,
-  "forward_12m": 121.86,
-  "fecha_curva_omip": "2026-12-07",
-  "fijo_teorico": 159.86,
+  "forward_12m": 117.79,
+  "fecha_curva_omip": "2026-12-08",
+  "fijo_teorico": 155.79,
   "mejor_fijo_catalogo": 109.9,
-  "ventana_fijacion": 49.96,
+  "ventana_fijacion": 45.89,
   "lectura": "ABIERTA",
   "parametros": {
    "peajes_ajustes": 28.0,
@@ -31,17 +31,17 @@
   "fuente": "MIBGAS (spot PVB) + MIBGAS Derivatives (futuros)",
   "spot_mes_en_curso": {
    "mes": "2026-12",
-   "media": 83.31,
-   "dias_con_dato": 7
+   "media": 82.32,
+   "dias_con_dato": 8
   },
   "spot_ultimo_mes_cerrado": {
    "mes": "2026-11",
    "media": 88.07
   },
   "spot_media_12m": 54.23,
-  "forward_12m": 63.19,
-  "fecha_curva": "2026-12-04",
-  "forward_menos_spot": -20.12,
+  "forward_12m": 60.79,
+  "fecha_curva": "2026-12-07",
+  "forward_menos_spot": -21.53,
   "estructura": "BACKWARDATION"
  }
 }
