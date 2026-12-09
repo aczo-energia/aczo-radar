@@ -1,61 +1,61 @@
 {
- "actualizado": "2026-12-08T06:29:29",
+ "actualizado": "2026-12-09T04:11:36",
  "unidad": "EUR/MWh",
- "fecha_curva": "2026-12-08",
- "forward_12m": 117.79,
+ "fecha_curva": "2026-12-09",
+ "forward_12m": 119.6,
  "instrumentos": [
   {
    "clave": "M1",
    "instrumento": "FTB M Jan-27",
-   "precio": 172.52,
+   "precio": 178.75,
    "peso_forward": 0
   },
   {
    "clave": "M2",
    "instrumento": "FTB M Feb-27",
-   "precio": 156.73,
+   "precio": 163.3,
    "peso_forward": 0
   },
   {
    "clave": "M3",
    "instrumento": "FTB M Mar-27",
-   "precio": 111.63,
+   "precio": 111.65,
    "peso_forward": 0
   },
   {
    "clave": "M4",
    "instrumento": "FTB M Apr-27",
-   "precio": 86.82,
+   "precio": 88.99,
    "peso_forward": 0
   },
   {
    "clave": "M5",
    "instrumento": "FTB M May-27",
-   "precio": 90.0,
+   "precio": 92.25,
    "peso_forward": 0
   },
   {
    "clave": "M6",
    "instrumento": "FTB M Jun-27",
-   "precio": 93.18,
+   "precio": 95.51,
    "peso_forward": 0
   },
   {
    "clave": "Q1",
    "instrumento": "FTB Q1-27",
-   "precio": 146.65,
+   "precio": 150.85,
    "peso_forward": 3
   },
   {
    "clave": "Q2",
    "instrumento": "FTB Q2-27",
-   "precio": 90.0,
+   "precio": 92.25,
    "peso_forward": 3
   },
   {
    "clave": "Q3",
    "instrumento": "FTB Q3-27",
-   "precio": 116.99,
+   "precio": 117.8,
    "peso_forward": 3
   },
   {
@@ -67,37 +67,37 @@
   {
    "clave": "Q5",
    "instrumento": "FTB Q1-28",
-   "precio": 84.39,
+   "precio": 86.0,
    "peso_forward": 0
   },
   {
    "clave": "Q6",
    "instrumento": "FTB Q2-28",
-   "precio": 47.93,
+   "precio": 47.86,
    "peso_forward": 0
   },
   {
    "clave": "Q7",
    "instrumento": "FTB Q3-28",
-   "precio": 72.89,
+   "precio": 72.78,
    "peso_forward": 0
   },
   {
    "clave": "Y1",
    "instrumento": "FTB YR-27",
-   "precio": 117.7,
+   "precio": 119.5,
    "peso_forward": 0
   },
   {
    "clave": "Y2",
    "instrumento": "FTB YR-28",
-   "precio": 69.1,
+   "precio": 69.0,
    "peso_forward": 0
   },
   {
    "clave": "Y3",
    "instrumento": "FTB YR-29",
-   "precio": 61.4,
+   "precio": 62.4,
    "peso_forward": 0
   }
  ]
