@@ -1,67 +1,67 @@
 {
- "actualizado": "2026-12-09T04:11:36",
+ "actualizado": "2026-12-10T08:25:44",
  "unidad": "EUR/MWh",
- "fecha_curva": "2026-12-09",
- "forward_12m": 119.6,
+ "fecha_curva": "2026-12-10",
+ "forward_12m": 117.14,
  "instrumentos": [
   {
    "clave": "M1",
    "instrumento": "FTB M Jan-27",
-   "precio": 178.75,
+   "precio": 172.5,
    "peso_forward": 0
   },
   {
    "clave": "M2",
    "instrumento": "FTB M Feb-27",
-   "precio": 163.3,
+   "precio": 158.0,
    "peso_forward": 0
   },
   {
    "clave": "M3",
    "instrumento": "FTB M Mar-27",
-   "precio": 111.65,
+   "precio": 109.48,
    "peso_forward": 0
   },
   {
    "clave": "M4",
    "instrumento": "FTB M Apr-27",
-   "precio": 88.99,
+   "precio": 86.96,
    "peso_forward": 0
   },
   {
    "clave": "M5",
    "instrumento": "FTB M May-27",
-   "precio": 92.25,
+   "precio": 90.15,
    "peso_forward": 0
   },
   {
    "clave": "M6",
    "instrumento": "FTB M Jun-27",
-   "precio": 95.51,
+   "precio": 93.34,
    "peso_forward": 0
   },
   {
    "clave": "Q1",
    "instrumento": "FTB Q1-27",
-   "precio": 150.85,
+   "precio": 146.3,
    "peso_forward": 3
   },
   {
    "clave": "Q2",
    "instrumento": "FTB Q2-27",
-   "precio": 92.25,
+   "precio": 90.15,
    "peso_forward": 3
   },
   {
    "clave": "Q3",
    "instrumento": "FTB Q3-27",
-   "precio": 117.8,
+   "precio": 116.2,
    "peso_forward": 3
   },
   {
    "clave": "Q4",
    "instrumento": "FTB Q4-27",
-   "precio": 117.5,
+   "precio": 115.91,
    "peso_forward": 3
   },
   {
@@ -79,25 +79,25 @@
   {
    "clave": "Q7",
    "instrumento": "FTB Q3-28",
-   "precio": 72.78,
+   "precio": 74.48,
    "peso_forward": 0
   },
   {
    "clave": "Y1",
    "instrumento": "FTB YR-27",
-   "precio": 119.5,
+   "precio": 117.05,
    "peso_forward": 0
   },
   {
    "clave": "Y2",
    "instrumento": "FTB YR-28",
-   "precio": 69.0,
+   "precio": 70.7,
    "peso_forward": 0
   },
   {
    "clave": "Y3",
    "instrumento": "FTB YR-29",
-   "precio": 62.4,
+   "precio": 63.4,
    "peso_forward": 0
   }
  ]
