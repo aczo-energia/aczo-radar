@@ -1,15 +1,15 @@
 {
- "actualizado": "2026-12-17T22:56:19",
+ "actualizado": "2026-12-18T22:56:37",
  "unidad": "EUR/MWh",
- "fecha_curva": "2026-12-17",
- "forward_12m": 57.99,
+ "fecha_curva": "2026-12-18",
+ "forward_12m": 59.22,
  "productos": [
   {
    "producto": "GMAES",
    "etiqueta": "Mes M+1 (Jan27-Jan27)",
    "entrega_ini": "2027-01-01",
    "entrega_fin": "2027-01-31",
-   "precio": 67.32,
+   "precio": 70.0,
    "peso_forward": 0
   },
   {
@@ -17,7 +17,7 @@
    "etiqueta": "Mes M+2 (Feb27-Feb27)",
    "entrega_ini": "2027-02-01",
    "entrega_fin": "2027-02-28",
-   "precio": 66.64,
+   "precio": 68.65,
    "peso_forward": 0
   },
   {
@@ -25,7 +25,7 @@
    "etiqueta": "Mes M+3 (Mar27-Mar27)",
    "entrega_ini": "2027-03-01",
    "entrega_fin": "2027-03-31",
-   "precio": 65.62,
+   "precio": 64.7,
    "peso_forward": 0
   },
   {
@@ -33,7 +33,7 @@
    "etiqueta": "Trimestre Q+1 (Jan27-Mar27)",
    "entrega_ini": "2027-01-01",
    "entrega_fin": "2027-03-31",
-   "precio": 66.99,
+   "precio": 69.06,
    "peso_forward": 3
   },
   {
@@ -41,7 +41,7 @@
    "etiqueta": "Trimestre Q+2 (Apr27-Jun27)",
    "entrega_ini": "2027-04-01",
    "entrega_fin": "2027-06-30",
-   "precio": 57.57,
+   "precio": 58.27,
    "peso_forward": 3
   },
   {
@@ -49,7 +49,7 @@
    "etiqueta": "Trimestre Q+3 (Jul27-Sep27)",
    "entrega_ini": "2027-07-01",
    "entrega_fin": "2027-09-30",
-   "precio": 54.4,
+   "precio": 55.3,
    "peso_forward": 3
   },
   {
@@ -57,7 +57,7 @@
    "etiqueta": "Trimestre Q+4 (Oct27-Dec27)",
    "entrega_ini": "2027-10-01",
    "entrega_fin": "2027-12-31",
-   "precio": 53.01,
+   "precio": 54.26,
    "peso_forward": 3
   },
   {
@@ -65,7 +65,7 @@
    "etiqueta": "Verano (abr-sep) (Apr27-Sep27)",
    "entrega_ini": "2027-04-01",
    "entrega_fin": "2027-09-30",
-   "precio": 55.98,
+   "precio": 56.78,
    "peso_forward": 0
   },
   {
@@ -73,7 +73,7 @@
    "etiqueta": "Invierno (oct-mar) (Oct27-Mar28)",
    "entrega_ini": "2027-10-01",
    "entrega_fin": "2028-03-31",
-   "precio": 51.54,
+   "precio": 52.92,
    "peso_forward": 0
   },
   {
@@ -81,7 +81,7 @@
    "etiqueta": "Año Y+1 (Jan27-Dec27)",
    "entrega_ini": "2027-01-01",
    "entrega_fin": "2027-12-31",
-   "precio": 56.87,
+   "precio": 59.95,
    "peso_forward": 0
   },
   {
@@ -89,7 +89,7 @@
    "etiqueta": "Año Y+2 (Jan28-Dec28)",
    "entrega_ini": "2028-01-01",
    "entrega_fin": "2028-12-31",
-   "precio": 38.91,
+   "precio": 39.57,
    "peso_forward": 0
   }
  ]
